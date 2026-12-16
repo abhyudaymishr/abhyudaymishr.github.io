@@ -1,12 +1,12 @@
 ---
-last_modified_at: "2026-11-16"
+last_modified_at: "2026-12-16"
 description: "Oculon combines Delhi hotspot forecasting, forward-time evaluation, spatial transport metrics, and Model Context Protocol tools for AI agents."
 seo_title: "Oculon: Hotspot Forecasting & MCP | Abhyuday Mishra"
 math: true
 short_title: "Oculon"
 category: "Scientific ML"
 cover: "/assets/images/oculon.svg"
-card_summary: "Spatiotemporal forecasting, forward-time evaluation, and tools for AI agents."
+card_summary: "I evaluated hotspot forecasts on 240,000+ Delhi records by training on the past and testing on successive time windows."
 featured: true
 title: "Oculon: Spatiotemporal Hotspot Forecasting & MCP Server"
 permalink: /projects/oculon/

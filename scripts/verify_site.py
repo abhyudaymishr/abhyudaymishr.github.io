@@ -97,7 +97,7 @@ require('/sitemap.xml' in (root/'robots.txt').read_text(),'robots.txt lacks site
 require(not (root/'scripts').exists() and not (root/'tests').exists() and not (root/'docs').exists() and not (root/'README.html').exists(),'Development files exposed in build')
 png=(root/'assets/images/seo-card.png').read_bytes()
 require(png[:8]==b'\x89PNG\r\n\x1a\n' and struct.unpack('>II',png[16:24])==(1200,630),'Social card must be a 1200 × 630 PNG')
-require((root/'assets/images/structure.svg').stat().st_size < 250_000, 'Hero asset exceeded size budget')
+require((root/'assets/images/trefoil.webp').stat().st_size < 250_000, 'Hero asset exceeded size budget')
 summary_path = os.environ.get('GITHUB_STEP_SUMMARY')
 
 if errors:
@@ -121,4 +121,4 @@ if summary_path:
         f.write(f"- **AI Discovery**: `llms.txt`, `llms-full.txt`, and `robots.txt` validated\n")
         f.write(f"- **Structured Data**: JSON-LD Person schema verified\n")
         f.write(f"- **Internal Links & Anchors**: All local references resolved\n")
-        f.write(f"- **Visual Assets**: 1200×630 PNG card and SVG hero verified within budget\n")
+        f.write(f"- **Visual Assets**: 1200×630 PNG card and WebP hero verified within budget\n")

@@ -1,12 +1,12 @@
 ---
-last_modified_at: "2026-11-16"
+last_modified_at: "2026-12-16"
 description: "GOLA is a completed neural operator project for PDE time advancement using geometry-induced sparse attention, local graphs, and physics-aware losses."
 seo_title: "GOLA: Geometric Neural Operator | Abhyuday Mishra"
 math: true
 short_title: "GOLA"
 category: "Scientific ML"
 cover: "/assets/images/operators.svg"
-card_summary: "Geometry-induced sparse attention for learning the evolution of physical systems."
+card_summary: "I used local mesh neighborhoods to limit which points attend to each other when predicting the next state of a physical system."
 featured: true
 title: "GOLA: Geometric Neural Operator with Sparse Local Attention"
 summary: "A formal operator-learning scaffold for one-step PDE time-advance operators using geometry-induced sparse attention and physics-aware losses."
